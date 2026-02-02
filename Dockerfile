@@ -9,6 +9,8 @@ RUN sdkmanager "build-tools;30.0.3" "platforms;android-33"
 # accept licenses for android sdk
 RUN yes | sdkmanager --licenses
 
+hese ho
+
 WORKDIR /home
 
 # create a debug keystore for signing apk
